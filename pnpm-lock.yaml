@@ -198,14 +198,14 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: ^17.6.3
-        version: 17.6.3
+        specifier: ^17.7.0
+        version: 17.7.0
       prettier:
         specifier: ^3.10.2
         version: 3.10.2
       prettier-plugin-sql-cst:
-        specifier: ^0.26.2
-        version: 0.26.2
+        specifier: ^0.27.0
+        version: 0.27.0
 
 packages:
 
@@ -441,8 +441,8 @@ packages:
   linguist-languages@9.5.0:
     resolution: {integrity: sha512-Wtg9O6iHNBYFJQVtPNwWCaWkNEqZqiCGI4gSkeH8TqvgZUyb1IUWmFSa9Z9UhT392/aX6Peoa91bH9sDah1ZVw==}
 
-  lint-staged@17.6.3:
-    resolution: {integrity: sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ==}
+  lint-staged@17.7.0:
+    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -464,8 +464,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  prettier-plugin-sql-cst@0.26.2:
-    resolution: {integrity: sha512-Pv71v/ZXuGKZymI5nUN+G+3eo/kf6SblRpvzrK86hbexoqhGCTZkCIWpwIIdWg24bcxwOwlNtyXhwEMgiCIpIA==}
+  prettier-plugin-sql-cst@0.27.0:
+    resolution: {integrity: sha512-/sVSwkHMlscYQ3B379UdCxJoWMFIBF5caWgktTUUGQfJ7L4u+UYEPuutetaTGcpjA5g9pwLp0N19XeQ/dIbbkA==}
 
   prettier@3.10.2:
     resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
@@ -489,8 +489,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  sql-parser-cst@0.46.0:
-    resolution: {integrity: sha512-30iaR6e0szzGrgiwKLkoXOlRZ72MVY0IEoAQpjqEqGrp8suWHTXQeZleJ0ADSTk4XBP+o8ypQeBvzBMw7ha8UQ==}
+  sql-parser-cst@0.48.0:
+    resolution: {integrity: sha512-A/qN+/77xz2d/BFy0oCtiCRfixx0nZyRs5ZijrrJ8ppJyV151bvTgtydZ2iZMxoCk0EuEom3yteeg2LeSGDSnQ==}
 
   string-argv@0.4.0:
     resolution: {integrity: sha512-UOtaksJ3SK3KLHba2i9I27fvuZNfBlImDP5wKsCOxCDMRDNxlipCe8rmnUAaDpqlQ93upnA0SzF2pjWhttozSA==}
@@ -776,7 +776,7 @@ snapshots:
 
   linguist-languages@9.5.0: {}
 
-  lint-staged@17.6.3:
+  lint-staged@17.7.0:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
@@ -801,10 +801,10 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  prettier-plugin-sql-cst@0.26.2:
+  prettier-plugin-sql-cst@0.27.0:
     dependencies:
       prettier: 3.10.2
-      sql-parser-cst: 0.46.0
+      sql-parser-cst: 0.48.0
 
   prettier@3.10.2: {}
 
@@ -816,7 +816,7 @@ snapshots:
 
   semver@7.8.5: {}
 
-  sql-parser-cst@0.46.0: {}
+  sql-parser-cst@0.48.0: {}
 
   string-argv@0.4.0: {}
 
